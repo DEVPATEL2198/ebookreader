@@ -1,0 +1,47 @@
+Chapter 1: The Beginning
+
+This is a sample book to test our e-book reader application. The app now supports multiple file formats including text files, PDF documents, and Excel spreadsheets.
+
+Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.
+
+Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
+
+Chapter 2: Features
+
+Our book reader includes the following features:
+
+1. Support for multiple file formats (TXT, PDF, Excel)
+2. Customizable reading settings (font size, themes, line spacing)
+3. Bookmarks and progress tracking
+4. Night mode and sepia themes
+5. Page navigation and progress slider
+6. Book library management
+
+The application provides a clean and intuitive interface that makes reading digital documents a pleasant experience. Users can easily import their documents and start reading immediately.
+
+Chapter 3: Usage
+
+To use the book reader:
+
+1. Tap the + button to add a book
+2. Select a supported file from your device
+3. The book will be automatically imported and processed
+4. Tap on the book to start reading
+5. Tap anywhere on the screen to show/hide controls
+6. Use the settings to customize your reading experience
+
+The app saves your reading progress automatically, so you can pick up where you left off anytime.
+
+Chapter 4: Technical Details
+
+The application is built using Flutter and supports:
+
+- Text files (.txt)
+- PDF documents (.pdf) 
+- Excel spreadsheets (.xlsx, .xls)
+
+Each file type is processed differently to extract readable text content. PDF files use text extraction to get the content from each page, while Excel files extract data from all sheets and present it in a readable format.
+
+The app uses local storage to save your books, reading progress, bookmarks, and settings, ensuring your data stays private and accessible offline.
+
+This completes our sample book for testing the e-book reader application. You can now test different features like bookmarks, progress tracking, and reading settings.
